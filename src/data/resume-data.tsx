@@ -182,6 +182,17 @@ export const RESUME_DATA: ResumeData = {
     //   type: "talk"
     // },
     {
+      title: "Margin",
+      techStack: ["Swift", "AppKit", "macOS", "Markdown", "Obsidian"],
+      description:
+        "Open-source floating Markdown editor for macOS that opens over any app, including fullscreen ones, with a shortcut. Works on Obsidian vaults. Native, 1.5 MB, no third-party code and no network access.",
+      link: {
+        label: "GitHub",
+        href: "https://github.com/furkanakkurt/margin",
+      },
+      type: "project"
+    },
+    {
       title: "Plantify",
       techStack: ["Flutter", "Node.js", "PyTorch", "Docker", "Arduino"],
       description:
