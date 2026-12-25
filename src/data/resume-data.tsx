@@ -78,7 +78,7 @@ export const RESUME_DATA: ResumeData = {
       link: "https://lyrebirdstudio.net/",
       badges: ["GenAI", "AWS", "Python", "TypeScript", "GCP"],
       title: "Cloud DevOps Engineer",
-      start: "Februray 2023",
+      start: "February 2023",
       end: "August 2025",
       description: (
         <ul className="list-inside list-disc">
