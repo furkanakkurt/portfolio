@@ -8,7 +8,7 @@ export const RESUME_DATA: ResumeData = {
   about: "Software Engineer & Architect dedicated to build highly reliable, scalable and secure systems.",
   summary: (
     <>
-      I'm Furkan Akkurt, Cloud DevOps Engineer with Full Stack development background and academic foundation. My journey in the tech world has been quite the adventure. Academically, I have worked on Medical Image Reconstruction and Analysis using Deep Learning and Privacy-Preserving Federated Learning where I cultivated a rich knowledge base. From optimizing cloud infrastructure to building robust backend systems, I have been working on developing, building, and deploying mid to large scale systems, and ensuring their high-availability, optimizing performance, scalability, and reliability in the ever-evolving cloud environment, using IaC and DevOps tools. I have also been working on MLOps and DataOps to build and deploy machine learning models and data pipelines.
+      I'm Furkan Akkurt, Senior Software Engineer at Turbo Law with Cloud DevOps and Full Stack development background and academic foundation. My journey in the tech world has been quite the adventure. Academically, I have worked on Medical Image Reconstruction and Analysis using Deep Learning and Privacy-Preserving Federated Learning where I cultivated a rich knowledge base. From optimizing cloud infrastructure to building robust backend systems, I have been working on developing, building, and deploying mid to large scale systems, and ensuring their high-availability, optimizing performance, scalability, and reliability in the ever-evolving cloud environment, using IaC and DevOps tools. I have also been working on MLOps and DataOps to build and deploy machine learning models and data pipelines.
     </>
   ),
   avatarUrl: "https://avatars.githubusercontent.com/u/39063959?v=4",
@@ -44,12 +44,27 @@ export const RESUME_DATA: ResumeData = {
   ],
   work: [
     {
+      company: "Turbo Law",
+      link: "https://turbolaw.ai/",
+      badges: ["LegalTech", "GenAI", "Python", "Backend", "Platform"],
+      title: "Senior Software Engineer",
+      start: "December 2026",
+      end: "Present",
+      description: (
+        <ul className="list-inside list-disc">
+          <li>
+            Building backend and platform services for an AI-native litigation platform that reads the full case file and prepares work for attorney review.
+          </li>
+        </ul>
+      ),
+    },
+    {
       company: "Garanti BBVA Teknoloji",
       link: "https://www.garantibbvateknoloji.com.tr/",
       badges: ["Java", "Spring", "Framework Development", "Banking"],
       title: "Software Engineer",
       start: "August 2025",
-      end: "Present",
+      end: "November 2026",
       description: (
         <ul className="list-inside list-disc">
           <li>
